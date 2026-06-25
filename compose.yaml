@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: university-presence-db
+    restart: always
+    environment:
+      POSTGRES_DB: university_presence
+      POSTGRES_USER: presence_user
+      POSTGRES_PASSWORD: presence_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

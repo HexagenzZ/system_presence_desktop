@@ -1,0 +1,14 @@
+[project]
+name = "university-presence"
+version = "0.1.0"
+description = "A clean and modern multi-role presence tracking desktop application using Python, Tkinter, and PostgreSQL."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "psycopg[binary]>=3.2.0",
+    "bcrypt>=4.1.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+university-presence = "main:main"
